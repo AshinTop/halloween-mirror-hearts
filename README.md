@@ -4,7 +4,7 @@
 
 **Two little ghosts. One move. A way home together.** Moonlit Mirrors is an original Halloween love puzzle created for [Love Game](https://love-game.org/). Guide blue Luna and pink Rose through paired rooms: one direction controls both, walls change their rhythm, and a mirror can turn a simple step into a lovely puzzle. Their reward is a small, animated reunion.
 
-**[Play online](https://halloween-mirror-hearts.crazy3d.org/)** · [All Halloween games](https://github.com/AshinTop/halloween-games) · [Embedding guide](EMBEDDING.md) · [Design notes](DESIGN.md)
+**[Play online](https://crazy3d.org/halloween-mirror-hearts)** · [All Halloween games](https://github.com/AshinTop/halloween-games) · [Embedding guide](EMBEDDING.md) · [Design notes](DESIGN.md)
 
 **Document languages:** English, 简体中文, Español, Português (Brasil), 日本語. **Game interface:** English and Simplified Chinese only; the other README languages do not add in-game translations.
 
@@ -65,6 +65,8 @@ Actual game interface in a compact browser iframe. This illustrates the layout; 
 
 ## Embed it on your site
 
+Player page: [Play on Crazy3D](https://crazy3d.org/halloween-mirror-hearts). For embedding, use the direct game URL `https://halloween-mirror-hearts.crazy3d.org/`, not the Crazy3D page. Keep the iframe example below on the game subdomain.
+
 ```html
 <iframe src="https://halloween-mirror-hearts.crazy3d.org/"
   title="Moonlit Mirrors"
@@ -94,10 +96,10 @@ The game source does not require an account, remote API, advertising SDK, or ext
 
 ## More moonlit adventures 🍬
 
-- [Haunted Hearts](https://halloween-love-game.crazy3d.org/) · [Source](https://github.com/AshinTop/halloween-love-game) — Two ghosts, pressure gates, and a shared lantern.
-- [Ghost Lanterns 3D](https://halloween-3d.crazy3d.org/) · [Source](https://github.com/AshinTop/halloween-3d) — Spatial Lights Out with linked lanterns.
-- [Pumpkin Shift](https://halloween-pumpkin-shift.crazy3d.org/) · [Source](https://github.com/AshinTop/halloween-pumpkin-shift) — Number-sliding rooms with Moon Glides.
-- [Witch’s Potion Match](https://halloween-potion-match.crazy3d.org/) · [Source](https://github.com/AshinTop/halloween-potion-match) — Match ingredients and light recipe candles.
+- [Haunted Hearts](https://crazy3d.org/halloween-love-game) · [Source](https://github.com/AshinTop/halloween-love-game) — Two ghosts, pressure gates, and a shared lantern.
+- [Ghost Lanterns 3D](https://crazy3d.org/halloween-3d) · [Source](https://github.com/AshinTop/halloween-3d) — Spatial Lights Out with linked lanterns.
+- [Pumpkin Shift](https://crazy3d.org/halloween-pumpkin-shift) · [Source](https://github.com/AshinTop/halloween-pumpkin-shift) — Number-sliding rooms with Moon Glides.
+- [Witch’s Potion Match](https://crazy3d.org/halloween-potion-match) · [Source](https://github.com/AshinTop/halloween-potion-match) — Match ingredients and light recipe candles.
 
 ## Credits and a little support
 

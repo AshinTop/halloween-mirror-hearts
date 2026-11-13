@@ -4,7 +4,7 @@
 
 **小さなおばけがふたり。動かす方向はひとつ。一緒に帰れる道を探そう。** Moonlit Mirrors は [Love Game](https://love-game.org/) のために作られた、オリジナルのハロウィンパズルです。青い Luna とピンクの Rose を、対になった部屋から導きます。壁と鏡を利用して足並みをそろえると、やさしい再会が待っています。
 
-**[今すぐ遊ぶ](https://halloween-mirror-hearts.crazy3d.org/)** · [ハロウィンゲーム集](https://github.com/AshinTop/halloween-games) · [埋め込みガイド](EMBEDDING.md) · [設計ノート](DESIGN.md)
+**[今すぐ遊ぶ](https://crazy3d.org/halloween-mirror-hearts)** · [ハロウィンゲーム集](https://github.com/AshinTop/halloween-games) · [埋め込みガイド](EMBEDDING.md) · [設計ノート](DESIGN.md)
 
 **README の言語：** English、简体中文、Español、Português (Brasil)、日本語。**ゲーム内の表示は英語と簡体字中国語のみ**です。日本語などの README があっても、ゲームのメニューがその言語に対応しているわけではありません。
 
@@ -65,6 +65,8 @@ Rose の隣を押した場合は、彼女が画面上で動く方向に入力を
 
 ## 自分のサイトに埋め込む
 
+プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/halloween-mirror-hearts)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://halloween-mirror-hearts.crazy3d.org/` を使用してください。下の iframe 例ではゲームのサブドメインを使用しています。
+
 ```html
 <iframe src="https://halloween-mirror-hearts.crazy3d.org/"
   title="Moonlit Mirrors"
@@ -94,10 +96,10 @@ npm test
 
 ## 月明かりの下でもうひと遊び 🍬
 
-- [Haunted Hearts](https://halloween-love-game.crazy3d.org/) · [ソース](https://github.com/AshinTop/halloween-love-game) — 二人のおばけ、仕掛け扉、共有するランタン.
-- [Ghost Lanterns 3D](https://halloween-3d.crazy3d.org/) · [ソース](https://github.com/AshinTop/halloween-3d) — 連動するランタンの立体 Lights Out.
-- [Pumpkin Shift](https://halloween-pumpkin-shift.crazy3d.org/) · [ソース](https://github.com/AshinTop/halloween-pumpkin-shift) — Moon Glide を使う数字スライドパズル.
-- [Witch’s Potion Match](https://halloween-potion-match.crazy3d.org/) · [ソース](https://github.com/AshinTop/halloween-potion-match) — 材料を 3 つそろえてレシピとろうそくを完成.
+- [Haunted Hearts](https://crazy3d.org/halloween-love-game) · [ソース](https://github.com/AshinTop/halloween-love-game) — 二人のおばけ、仕掛け扉、共有するランタン.
+- [Ghost Lanterns 3D](https://crazy3d.org/halloween-3d) · [ソース](https://github.com/AshinTop/halloween-3d) — 連動するランタンの立体 Lights Out.
+- [Pumpkin Shift](https://crazy3d.org/halloween-pumpkin-shift) · [ソース](https://github.com/AshinTop/halloween-pumpkin-shift) — Moon Glide を使う数字スライドパズル.
+- [Witch’s Potion Match](https://crazy3d.org/halloween-potion-match) · [ソース](https://github.com/AshinTop/halloween-potion-match) — 材料を 3 つそろえてレシピとろうそくを完成.
 
 ## 制作クレジットと応援
 

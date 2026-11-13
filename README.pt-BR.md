@@ -4,7 +4,7 @@
 
 **Dois fantasminhas. Um movimento. Um caminho para casa juntos.** Moonlit Mirrors é um quebra-cabeça original de Halloween criado para o [Love Game](https://love-game.org/). Guie Luna, azul, e Rose, rosa, por salas em pares. Uma direção controla os dois, paredes mudam o ritmo e espelhos transformam passos simples em desafios. No final, espera um reencontro carinhoso.
 
-**[Jogar agora](https://halloween-mirror-hearts.crazy3d.org/)** · [Coleção de Halloween](https://github.com/AshinTop/halloween-games) · [Guia de incorporação](EMBEDDING.md) · [Notas de design](DESIGN.md)
+**[Jogar agora](https://crazy3d.org/halloween-mirror-hearts)** · [Coleção de Halloween](https://github.com/AshinTop/halloween-games) · [Guia de incorporação](EMBEDDING.md) · [Notas de design](DESIGN.md)
 
 **Idiomas da documentação:** English, 简体中文, Español, Português (Brasil), 日本語. **Interface do jogo:** apenas inglês e chinês simplificado. Os demais idiomas do README não significam que os menus do jogo já foram traduzidos.
 
@@ -65,6 +65,8 @@ Interface real capturada em um iframe compacto no navegador. A imagem mostra a o
 
 ## Coloque o jogo no seu site
 
+Página para jogar: [Jogar na Crazy3D](https://crazy3d.org/halloween-mirror-hearts). Para incorporar o jogo, use o endereço direto `https://halloween-mirror-hearts.crazy3d.org/`, não a página da Crazy3D. O exemplo de iframe abaixo mantém o subdomínio do jogo.
+
 ```html
 <iframe src="https://halloween-mirror-hearts.crazy3d.org/"
   title="Moonlit Mirrors"
@@ -94,10 +96,10 @@ O código do jogo não exige conta, API remota, SDK de anúncios nem CDN de arqu
 
 ## Outras aventuras ao luar 🍬
 
-- [Haunted Hearts](https://halloween-love-game.crazy3d.org/) · [Código](https://github.com/AshinTop/halloween-love-game) — Dois fantasmas, portões e uma lanterna compartilhada.
-- [Ghost Lanterns 3D](https://halloween-3d.crazy3d.org/) · [Código](https://github.com/AshinTop/halloween-3d) — Lights Out espacial com lanternas conectadas.
-- [Pumpkin Shift](https://halloween-pumpkin-shift.crazy3d.org/) · [Código](https://github.com/AshinTop/halloween-pumpkin-shift) — Quebra-cabeças deslizantes com Moon Glides.
-- [Witch’s Potion Match](https://halloween-potion-match.crazy3d.org/) · [Código](https://github.com/AshinTop/halloween-potion-match) — Combine ingredientes e acenda velas.
+- [Haunted Hearts](https://crazy3d.org/halloween-love-game) · [Código](https://github.com/AshinTop/halloween-love-game) — Dois fantasmas, portões e uma lanterna compartilhada.
+- [Ghost Lanterns 3D](https://crazy3d.org/halloween-3d) · [Código](https://github.com/AshinTop/halloween-3d) — Lights Out espacial com lanternas conectadas.
+- [Pumpkin Shift](https://crazy3d.org/halloween-pumpkin-shift) · [Código](https://github.com/AshinTop/halloween-pumpkin-shift) — Quebra-cabeças deslizantes com Moon Glides.
+- [Witch’s Potion Match](https://crazy3d.org/halloween-potion-match) · [Código](https://github.com/AshinTop/halloween-potion-match) — Combine ingredientes e acenda velas.
 
 ## Créditos e apoio
 

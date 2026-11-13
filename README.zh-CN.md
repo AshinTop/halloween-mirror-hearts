@@ -4,7 +4,7 @@
 
 **两只小幽灵，同一个方向，一起回家的办法。** Moonlit Mirrors 是为 [Love Game](https://love-game.org/) 创作的原创万圣节双角色解谜游戏。蓝色的 Luna 和粉色的 Rose 分别困在镜像房间里，一次操作会同时影响两人。借助墙壁、钥匙和镜像切换，把他们一起送到爱心门口，迎接一个温柔的拥抱。
 
-**[在线试玩](https://halloween-mirror-hearts.crazy3d.org/)** · [万圣节游戏总合集](https://github.com/AshinTop/halloween-games) · [嵌入说明](EMBEDDING.md) · [设计说明](DESIGN.md)
+**[在线试玩](https://crazy3d.org/halloween-mirror-hearts)** · [万圣节游戏总合集](https://github.com/AshinTop/halloween-games) · [嵌入说明](EMBEDDING.md) · [设计说明](DESIGN.md)
 
 **文档语言：** English、简体中文、Español、Português (Brasil)、日本語。**游戏界面目前仅支持英语和简体中文**；西班牙语、葡萄牙语和日语版本为完整说明文档，并非已实现的界面翻译。
 
@@ -65,6 +65,8 @@
 
 ## 嵌入你的站点
 
+玩家页面：[在 Crazy3D 游玩](https://crazy3d.org/halloween-mirror-hearts)。嵌入时使用游戏直连地址 `https://halloween-mirror-hearts.crazy3d.org/`，不要把 Crazy3D 游戏介绍页用作 iframe；下方示例保留游戏子域名。
+
 ```html
 <iframe src="https://halloween-mirror-hearts.crazy3d.org/"
   title="Moonlit Mirrors"
@@ -94,10 +96,10 @@ npm test
 
 ## 下一段月光小冒险 🍬
 
-- [Haunted Hearts](https://halloween-love-game.crazy3d.org/) · [源码](https://github.com/AshinTop/halloween-love-game) — 双幽灵、压力门与共享灯笼.
-- [Ghost Lanterns 3D](https://halloween-3d.crazy3d.org/) · [源码](https://github.com/AshinTop/halloween-3d) — 带灵魂联动的 3D 熄灯谜题.
-- [Pumpkin Shift](https://halloween-pumpkin-shift.crazy3d.org/) · [源码](https://github.com/AshinTop/halloween-pumpkin-shift) — 带月光滑行的数字滑块谜题.
-- [Witch’s Potion Match](https://halloween-potion-match.crazy3d.org/) · [源码](https://github.com/AshinTop/halloween-potion-match) — 原料三消、配方收集与烛火目标.
+- [Haunted Hearts](https://crazy3d.org/halloween-love-game) · [源码](https://github.com/AshinTop/halloween-love-game) — 双幽灵、压力门与共享灯笼.
+- [Ghost Lanterns 3D](https://crazy3d.org/halloween-3d) · [源码](https://github.com/AshinTop/halloween-3d) — 带灵魂联动的 3D 熄灯谜题.
+- [Pumpkin Shift](https://crazy3d.org/halloween-pumpkin-shift) · [源码](https://github.com/AshinTop/halloween-pumpkin-shift) — 带月光滑行的数字滑块谜题.
+- [Witch’s Potion Match](https://crazy3d.org/halloween-potion-match) · [源码](https://github.com/AshinTop/halloween-potion-match) — 原料三消、配方收集与烛火目标.
 
 ## 制作说明与支持
 

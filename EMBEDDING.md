@@ -1,5 +1,13 @@
 # Embedding Moonlit Mirrors
 
+## Player page and iframe source / 玩家页面与嵌入地址
+
+- Player page / 玩家页面: [Crazy3D](https://crazy3d.org/halloween-mirror-hearts)
+- Iframe source / iframe 地址: `https://halloween-mirror-hearts.crazy3d.org/`
+
+Use the game subdomain for iframe embedding, not the Crazy3D player page. 游戏嵌入请使用上面的独立子域名，不要嵌入 Crazy3D 游戏页面。
+
+
 ## Static deployment
 
 Deploy the game’s HTML, CSS, JavaScript modules, `levels.js`, and `icon.svg` together. All imports are relative and there are no dependencies, external assets, build tools, or server APIs.
