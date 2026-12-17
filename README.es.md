@@ -45,7 +45,7 @@ La pista busca la ruta restante más corta considerando **posiciones, llave y fa
 
 Luna conserva su estrella y Rose su lazo mientras se acercan flotando, se abrazan y comparten un pequeño beso con un corazón. La secuencia de unos 2,8 segundos termina en una postura acogedora. Puedes cerrar el diálogo o avanzar de inmediato. Con movimiento reducido se muestra un abrazo estático. La animación no cambia reglas, movimientos ni estrellas.
 
-Las mejores marcas y preferencias se guardan en el navegador. Recargar reinicia la habitación elegida, sin recuperar posiciones incompletas. Un enlace como [habitación 9](https://halloween-mirror-hearts.crazy3d.org/#room=9) comparte el inicio, no una repetición.
+Las mejores marcas y preferencias se guardan en el navegador. Recargar reinicia la habitación elegida, sin recuperar posiciones incompletas. Un enlace como [habitación 9](https://crazy3d.org/embed/halloween-mirror-hearts/#room=9) comparte el inicio, no una repetición.
 
 ## Preguntas frecuentes
 
@@ -61,14 +61,14 @@ Las mejores marcas y preferencias se guardan en el navegador. Recargar reinicia 
 
 Interfaz real capturada en un iframe compacto del navegador. Ilustra la distribución de los controles; no es una prueba de rendimiento en un teléfono físico.
 
-[Ver la introducción de 24 segundos](https://halloween-mirror-hearts.crazy3d.org/intro.html) · [Descargar el MP4 con subtítulos](docs/media/intro.mp4). Este vídeo silencioso está montado con capturas reales del juego, no con una partida grabada de forma continua. Las imágenes reflejan la interfaz del momento de la captura y pueden ser anteriores a mejoras visuales posteriores.
+[Ver la introducción de 24 segundos](https://crazy3d.org/embed/halloween-mirror-hearts/intro.html) · [Descargar el MP4 con subtítulos](docs/media/intro.mp4). Este vídeo silencioso está montado con capturas reales del juego, no con una partida grabada de forma continua. Las imágenes reflejan la interfaz del momento de la captura y pueden ser anteriores a mejoras visuales posteriores.
 
 ## Añádelo a tu sitio
 
-Página para jugar: [Jugar en Crazy3D](https://crazy3d.org/halloween-mirror-hearts). Para incrustar el juego, utiliza la URL directa `https://halloween-mirror-hearts.crazy3d.org/`, no la página de Crazy3D. El ejemplo de iframe de abajo conserva el subdominio del juego.
+Página para jugar: [Jugar en Crazy3D](https://crazy3d.org/halloween-mirror-hearts). Para incrustar el juego, utiliza la URL directa `https://crazy3d.org/embed/halloween-mirror-hearts/`, no la página de Crazy3D. El ejemplo de iframe de abajo
 
 ```html
-<iframe src="https://halloween-mirror-hearts.crazy3d.org/"
+<iframe src="https://crazy3d.org/embed/halloween-mirror-hearts/"
   title="Moonlit Mirrors"
   style="display:block;width:100%;height:521px;border:0"
   allow="fullscreen" allowfullscreen></iframe>
