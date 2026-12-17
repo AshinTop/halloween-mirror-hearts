@@ -45,7 +45,7 @@ Rose の隣を押した場合は、彼女が画面上で動く方向に入力を
 
 クリアすると、星をつけた Luna とリボンの Rose がふわりと近づき、腕を回してハグ。小さなキスとハートの吹き出しのあと、寄り添う姿で落ち着きます。演出は約 2.8 秒で、次の部屋や閉じるボタンはすぐに使えます。動きを減らす設定では静かなハグの絵になります。ルール、手数、星は変わりません。
 
-最少クリア手数と設定はブラウザーに保存します。再読み込みでは選んだ部屋を最初から始め、途中の位置は復元しません。[部屋 9 のリンク](https://halloween-mirror-hearts.crazy3d.org/#room=9) は開始する部屋を共有するもので、プレイの再生ではありません。
+最少クリア手数と設定はブラウザーに保存します。再読み込みでは選んだ部屋を最初から始め、途中の位置は復元しません。[部屋 9 のリンク](https://crazy3d.org/embed/halloween-mirror-hearts/#room=9) は開始する部屋を共有するもので、プレイの再生ではありません。
 
 ## よくある質問
 
@@ -61,14 +61,14 @@ Rose の隣を押した場合は、彼女が画面上で動く方向に入力を
 
 実際のブラウザーで、小さな iframe 内の画面を撮影しています。画面構成を示す画像であり、実機スマートフォンの性能テストではありません。
 
-[24 秒の紹介動画を見る](https://halloween-mirror-hearts.crazy3d.org/intro.html) · [字幕付き MP4 をダウンロード](docs/media/intro.mp4)。無音の動画は実際のゲーム画面を並べた紹介で、連続したプレイの録画ではありません。画像や動画は撮影時点の画面を記録しており、その後の演出変更が含まれない場合があります。
+[24 秒の紹介動画を見る](https://crazy3d.org/embed/halloween-mirror-hearts/intro.html) · [字幕付き MP4 をダウンロード](docs/media/intro.mp4)。無音の動画は実際のゲーム画面を並べた紹介で、連続したプレイの録画ではありません。画像や動画は撮影時点の画面を記録しており、その後の演出変更が含まれない場合があります。
 
 ## 自分のサイトに埋め込む
 
-プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/halloween-mirror-hearts)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://halloween-mirror-hearts.crazy3d.org/` を使用してください。下の iframe 例ではゲームのサブドメインを使用しています。
+プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/halloween-mirror-hearts)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://crazy3d.org/embed/halloween-mirror-hearts/` を使用してください。
 
 ```html
-<iframe src="https://halloween-mirror-hearts.crazy3d.org/"
+<iframe src="https://crazy3d.org/embed/halloween-mirror-hearts/"
   title="Moonlit Mirrors"
   style="display:block;width:100%;height:521px;border:0"
   allow="fullscreen" allowfullscreen></iframe>

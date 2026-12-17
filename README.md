@@ -45,7 +45,7 @@ The hint searches the **current positions, key state, and phase** for a shortest
 
 On completion, Luna keeps her star and Rose her bow as they float together, lean into an embrace, and share a tiny kiss with a heart bubble. The roughly 2.8-second sequence settles into a quiet held pose. Next-room and close controls work immediately. Reduced-motion settings show the embrace without the approach animation. The celebration does not change the puzzle rules, moves, or stars.
 
-Best completed move counts and preferences stay in the browser. Reloading restarts the selected room; it does not restore an unfinished position. A link such as [room 9](https://halloween-mirror-hearts.crazy3d.org/#room=9) shares the starting room, not a replay.
+Best completed move counts and preferences stay in the browser. Reloading restarts the selected room; it does not restore an unfinished position. A link such as [room 9](https://crazy3d.org/embed/halloween-mirror-hearts/#room=9) shares the starting room, not a replay.
 
 ## FAQ
 
@@ -61,14 +61,14 @@ Best completed move counts and preferences stay in the browser. Reloading restar
 
 Actual game interface in a compact browser iframe. This illustrates the layout; it is not a physical-phone performance test.
 
-[Watch the 24-second introduction](https://halloween-mirror-hearts.crazy3d.org/intro.html) · [Download the captioned MP4](docs/media/intro.mp4). This silent visual tour is assembled from actual game screenshots, not a continuous gameplay recording. The screenshots and video show captured interface states and may predate later visual refinements.
+[Watch the 24-second introduction](https://crazy3d.org/embed/halloween-mirror-hearts/intro.html) · [Download the captioned MP4](docs/media/intro.mp4). This silent visual tour is assembled from actual game screenshots, not a continuous gameplay recording. The screenshots and video show captured interface states and may predate later visual refinements.
 
 ## Embed it on your site
 
-Player page: [Play on Crazy3D](https://crazy3d.org/halloween-mirror-hearts). For embedding, use the direct game URL `https://halloween-mirror-hearts.crazy3d.org/`, not the Crazy3D page. Keep the iframe example below on the game subdomain.
+Player page: [Play on Crazy3D](https://crazy3d.org/halloween-mirror-hearts). For embedding, use the direct game URL `https://crazy3d.org/embed/halloween-mirror-hearts/`, not the Crazy3D page.
 
 ```html
-<iframe src="https://halloween-mirror-hearts.crazy3d.org/"
+<iframe src="https://crazy3d.org/embed/halloween-mirror-hearts/"
   title="Moonlit Mirrors"
   style="display:block;width:100%;height:521px;border:0"
   allow="fullscreen" allowfullscreen></iframe>

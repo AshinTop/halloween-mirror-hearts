@@ -3,7 +3,7 @@
 ## Player page and iframe source / 玩家页面与嵌入地址
 
 - Player page / 玩家页面: [Crazy3D](https://crazy3d.org/halloween-mirror-hearts)
-- Iframe source / iframe 地址: `https://halloween-mirror-hearts.crazy3d.org/`
+- Iframe source / iframe 地址: `https://crazy3d.org/embed/halloween-mirror-hearts/`
 
 Use the game subdomain for iframe embedding, not the Crazy3D player page. 游戏嵌入请使用上面的独立子域名，不要嵌入 Crazy3D 游戏页面。
 
@@ -14,7 +14,7 @@ Deploy the game’s HTML, CSS, JavaScript modules, `levels.js`, and `icon.svg` t
 
 ```html
 <iframe
-  src="https://halloween-mirror-hearts.crazy3d.org/#room=1"
+  src="https://crazy3d.org/embed/halloween-mirror-hearts/#room=1"
   title="Moonlit Mirrors"
   width="100%"
   height="521"
